@@ -1,15 +1,18 @@
-# 👋 Hi, I'm Pritam Kumar
+# 👋 Hi, I'm Pritam Kumar Sahu
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&color=F7D200&center=true&vCenter=true&width=700&lines=Data+Analyst;Robotics+Enthusiast;Web+Developer;Building+Real+World+Projects" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&color=00C2FF&center=true&vCenter=true&width=800&lines=Data+Analyst;Robotics+Trainer;Digital+Marketer;Building+Creative+and+Real+World+Projects" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/github/followers/your-username?label=Followers&style=social" />
+  <a href="https://github.com/Pritamkr-22">
+    <img src="https://img.shields.io/github/followers/Pritamkr-22?label=Followers&style=social" />
   </a>
-  <a href="https://github.com/your-username/Portfolio">
-    <img src="https://img.shields.io/github/stars/your-username/Portfolio?style=social" />
+  <a href="https://github.com/Pritamkr-22/Portfolio">
+    <img src="https://img.shields.io/github/stars/Pritamkr-22/Portfolio?style=social" />
+  </a>
+  <a href="https://github.com/Pritamkr-22/Portfolio">
+    <img src="https://img.shields.io/github/forks/Pritamkr-22/Portfolio?style=social" />
   </a>
 </p>
 
@@ -17,124 +20,107 @@
 
 ## 🌐 Live Portfolio
 
-🚀 **Visit My Portfolio Website:**
-👉 https://your-portfolio-link.com
+🚀 **Explore My Portfolio:**
+👉 https://pritamkr-22.github.io/Portfolio/
 
 ---
 
-## 🧑‍💻 About Me
+## 🧑‍💻 About This Project
 
-Hi, I'm **Pritam Kumar**, a passionate and motivated tech enthusiast 👨‍💻
+This is my **personal portfolio website** designed to showcase my skills, projects, and professional journey in a clean and interactive way.
 
-* 📊 Aspiring **Data Analyst**
-* 🤖 Robotics Project Builder
-* 🌐 Web Developer
-* 📈 Interested in solving real-world problems using data
-* 🚀 Always learning new technologies
+It reflects my work in **Data Analysis, Robotics, and Digital Marketing**, combining creativity with functionality.
+The goal of this portfolio is to present my work in a **modern, responsive, and user-friendly interface**.
 
 ---
 
-## ✨ Portfolio Features
+## ✨ Features
 
-✔️ Modern and clean UI
-✔️ Fully responsive design
-✔️ Project showcase section
-✔️ Resume download option
-✔️ Social media integration
-✔️ Smooth user experience
+✔️ Fully Responsive Design (Mobile + Desktop)
+✔️ Smooth Animations & Transitions
+✔️ Clean and Modern UI
+✔️ Fast Loading Performance
+✔️ Functional Contact Form (EmailJS Integration)
+✔️ Organized Project Showcase
+✔️ Resume Download Option
+✔️ Social Media Integration
+
+---
+
+## 🧩 Portfolio Sections
+
+* 🏠 Home
+* 👨‍💼 About
+* 🛠️ Services
+* 📂 Projects
+* 📞 Contact
+* 📄 Resume Download
+* 🔗 Social Media Links
 
 ---
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/EmailJS-FF6F00?style=for-the-badge&logo=gmail&logoColor=white" />
 </p>
 
 ---
 
 ## 📸 Portfolio Preview
 
-<p align="center">
-  <img src="images/your-image-name.png" width="85%" alt="Portfolio Preview"/>
-</p>
+### 🏠 Home Section
 
----
+<img src="https://github.com/Pritamkr-22/Portfolio/blob/main/Home.png" width="100%" />
 
-## 📂 Project Structure
+### 👨‍💼 About Section
 
-```
-Portfolio/
-│── index.html
-│── style.css
-│── script.js
-│── images/
-│── README.md
-```
+<img src="https://github.com/Pritamkr-22/Portfolio/blob/main/About.png" width="100%" />
+
+### 🛠️ Services Section
+
+<img src="https://github.com/Pritamkr-22/Portfolio/blob/main/Service.png" width="100%" />
+
+### 📂 Projects Section
+
+<img src="https://github.com/Pritamkr-22/Portfolio/blob/main/Project.png" width="100%" />
+
+### 📞 Contact Section
+
+<img src="https://github.com/Pritamkr-22/Portfolio/blob/main/Contact.png" width="100%" />
 
 ---
 
 ## 🚀 Run Locally
 
-1️⃣ Clone the repository
-
 ```bash
-git clone https://github.com/your-username/Portfolio.git
-```
-
-2️⃣ Navigate into folder
-
-```bash
+git clone https://github.com/Pritamkr-22/Portfolio.git
 cd Portfolio
 ```
 
-3️⃣ Open in browser
-
-* Double click `index.html`
+Open `index.html` in your browser
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Purpose of This Portfolio
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight" />
-</p>
-
----
-
-## 🔗 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/your-link">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
-
----
-
-## 🌟 Future Improvements
-
-* 🔐 Add backend for contact form
-* 🧠 Integrate AI features
-* 📊 Add advanced data analytics dashboards
-* 🎨 Improve UI animations
+* Showcase my technical and creative skills
+* Present my projects in a structured way
+* Build a strong personal brand online
+* Make it easy for recruiters and collaborators to connect
 
 ---
 
 ## ⭐ Support
 
-If you like this project, please give it a ⭐ on GitHub!
+If you like this project, please consider giving it a ⭐ on GitHub — it really motivates me to build more!
 
 ---
 
 <p align="center">
-  🔥 Made with passion by <b>Pritam Kumar</b> 🔥  
+  🔥 Designed & Developed by <b>Pritam Kumar Sahu</b> 🔥  
 </p>
